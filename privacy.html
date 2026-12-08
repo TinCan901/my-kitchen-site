@@ -26,6 +26,7 @@
   <h2>1. Signing in with Google</h2>
   <p>You sign in with your Google account. Google shares your <strong>name, email address, profile photo and Google account ID</strong> with the app. The app uses these to show who is signed in and to keep each account's kitchen separate on a shared phone.</p>
   <p>Google also asks you to allow My Kitchen to <strong>use Gemini on your behalf</strong>. The app never sees or stores your Google password. Google's sign-in system on your phone keeps the sign-in secure.</p>
+  <p><strong>Web version</strong> (my-kitchen.expo.app): so you don't have to sign in again every hour, Google gives the website a long-lasting sign-in key. It is <strong>encrypted and kept in a secure cookie in your own browser</strong>, which other websites and page scripts can't read. My Kitchen's small web server (hosted by Expo) uses it only to get fresh Gemini access for you, and does not save it in any database. Logging out deletes the cookie.</p>
 
   <h2>2. Information stored on your phone</h2>
   <p>Your <strong>pantry items, shopping list and recipes</strong> (including recipes you type in or scan) are saved only in the app's storage on your phone. They are not uploaded to us. Logging out keeps them on the phone for when you sign in again.</p>
@@ -56,7 +57,7 @@
   <h2>7. Your choices and deleting your data</h2>
   <ul>
     <li><strong>Delete your kitchen data:</strong> delete items and recipes in the app, or uninstall the app (or clear its storage in your phone settings) to remove everything stored on the phone.</li>
-    <li><strong>Remove Google access:</strong> log out in Settings, and remove My Kitchen from <a href="https://myaccount.google.com/connections">your Google account's connected apps</a>.</li>
+    <li><strong>Remove Google access:</strong> log out in Settings (on the web version this also deletes the sign-in cookie), and remove My Kitchen from <a href="https://myaccount.google.com/connections">your Google account's connected apps</a>.</li>
     <li><strong>Questions or requests:</strong> under POPIA you may ask what personal information we hold, and ask us to correct or delete it. Because we don't keep your information on our own servers, there is usually nothing held by us, but we are happy to help. Email us at the address below.</li>
   </ul>
 
